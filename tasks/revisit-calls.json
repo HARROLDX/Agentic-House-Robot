@@ -1,0 +1,35 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "desk"
+    ]
+  },
+  {
+    "skill": "look",
+    "tilt_deg": 30
+  },
+  {
+    "skill": "search",
+    "label": "desk"
+  },
+  {
+    "skill": "watch",
+    "labels": []
+  },
+  {
+    "skill": "navigate_room",
+    "room": "living"
+  },
+  {
+    "skill": "navigate_room",
+    "room": "bedroom"
+  },
+  {
+    "skill": "dock",
+    "label": "bedroom/desk"
+  },
+  {
+    "skill": "settle"
+  }
+]

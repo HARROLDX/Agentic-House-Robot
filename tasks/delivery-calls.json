@@ -1,0 +1,61 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "bottle",
+      "desk"
+    ]
+  },
+  {
+    "skill": "navigate_room",
+    "room": "kitchen"
+  },
+  {
+    "skill": "search",
+    "label": "bottle"
+  },
+  {
+    "skill": "dock",
+    "label": "bottle"
+  },
+  {
+    "skill": "pick",
+    "label": "bottle"
+  },
+  {
+    "skill": "carry"
+  },
+  {
+    "skill": "navigate_room",
+    "room": "bedroom"
+  },
+  {
+    "skill": "search",
+    "label": "desk"
+  },
+  {
+    "skill": "dock",
+    "label": "bedroom/desk"
+  },
+  {
+    "skill": "place",
+    "label": "desk"
+  },
+  {
+    "skill": "inspect",
+    "label": "desk"
+  },
+  {
+    "skill": "inspect",
+    "label": "bottle"
+  },
+  {
+    "skill": "relation",
+    "predicate": "on",
+    "subject": "bottle",
+    "reference": "bedroom/desk"
+  },
+  {
+    "skill": "settle"
+  }
+]

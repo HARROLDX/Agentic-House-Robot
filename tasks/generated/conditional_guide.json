@@ -1,0 +1,18 @@
+{
+  "name": "conditional_bedroom_guide",
+  "description": "Report from the living room whether the bottle was on the bedroom desk. Bring the visitor back to that desk only when the remembered bottle was there.",
+  "steps": [
+    {"skill": "watch", "labels": ["desk", "bottle"]},
+    {"skill": "look", "tilt_deg": 29},
+    {"skill": "search", "label": "desk"},
+    {"skill": "search", "label": "bottle"},
+    {"skill": "watch", "labels": []},
+    {"skill": "navigate_room", "room": "living"},
+    {"skill": "relation", "subject": "bottle", "predicate": "on", "reference": "bedroom/desk"},
+    {"when": "consistent", "then": [
+      {"skill": "navigate_room", "room": "bedroom"},
+      {"skill": "dock", "label": "bedroom/desk"}
+    ]},
+    {"skill": "settle"}
+  ]
+}

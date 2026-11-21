@@ -1,0 +1,32 @@
+<launch>
+  <rosparam>
+    common: {lid_topic: /house/scan, imu_topic: /house/imu, time_sync_en: false}
+    preprocess: {lidar_type: 2, scan_line: 16, blind: 0.28}
+    mapping:
+      acc_cov: 0.03
+      gyr_cov: 0.003
+      b_acc_cov: 0.0001
+      b_gyr_cov: 0.0001
+      fov_degree: 360.0
+      det_range: 30.0
+      extrinsic_est_en: false
+      extrinsic_T: [0.0, 0.0, 0.0]
+      extrinsic_R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+    publish: {scan_publish_en: true, dense_publish_en: true, scan_bodyframe_pub_en: true, path_en: false}
+    point_filter_num: 1
+    filter_size_surf: 0.09
+    filter_size_map: 0.12
+    cube_side_length: 120.0
+    keyframe_meter_gap: 0.22
+    keyframe_deg_gap: 8.0
+    sc_dist_thres: 0.16
+    sc_max_radius: 15.0
+    mapviz_filter_size: 0.10
+  </rosparam>
+  <param name="save_directory" value="/episode/pgo/"/>
+  <node pkg="fast_lio" type="fastlio_mapping" name="laserMapping" required="true" output="screen"/>
+  <node pkg="aloam_velodyne" type="alaserPGO" name="posegraph" required="true" output="screen">
+    <remap from="/aft_mapped_to_init" to="/Odometry"/>
+    <remap from="/velodyne_cloud_registered_local" to="/cloud_registered_body"/>
+  </node>
+</launch>

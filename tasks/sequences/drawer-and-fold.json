@@ -1,0 +1,8 @@
+{
+  "scenario": "shirt",
+  "spawn": [5.58, -3.6, 0.0],
+  "instructions": [
+    {"request": "Open the kitchen drawer and close it again.", "contract": "drawer"},
+    {"request": "现在去卧室把床上的 T 恤叠好，再回到客厅正中央停下等我。", "contract": "fold-return"}
+  ]
+}

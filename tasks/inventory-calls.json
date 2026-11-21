@@ -1,0 +1,9 @@
+[
+ {"skill":"watch","labels":["desk","bottle"]},
+ {"skill":"look","tilt_deg":29},
+ {"skill":"search","label":"desk"},
+ {"skill":"search","label":"bottle"},
+ {"skill":"watch","labels":[]},
+ {"skill":"navigate_room","room":"living"},
+ {"skill":"relation","subject":"bottle","predicate":"on","reference":"bedroom/desk"}
+]

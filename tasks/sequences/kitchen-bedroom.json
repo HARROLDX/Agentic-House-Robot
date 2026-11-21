@@ -1,0 +1,9 @@
+{
+  "scenario":"standard",
+  "spawn":[5.58,-3.6,0.0],
+  "instructions":[
+    {"request":"Open the kitchen drawer and then shut it completely.","contract":"drawer"},
+    {"request":"Pick the floor carton up and put it inside the wastebasket.","contract":"cleanup"},
+    {"request":"接下来，把厨房的瓶子拿到卧室，放在书桌上。","contract":"delivery"}
+  ]
+}

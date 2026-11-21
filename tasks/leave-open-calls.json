@@ -1,0 +1,21 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "drawer handle"
+    ]
+  },
+  {
+    "skill": "inspect",
+    "label": "drawer handle"
+  },
+  {
+    "skill": "open_drawer"
+  },
+  {
+    "skill": "stow"
+  },
+  {
+    "skill": "settle"
+  }
+]

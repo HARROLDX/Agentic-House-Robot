@@ -1,0 +1,8 @@
+{
+  "scenario":"floor",
+  "spawn":[-7.76,0.85,2.40],
+  "instructions":[
+    {"request":"Check the bedroom bottle. Put it onto the desk if it is on the floor.","contract":"tidy"},
+    {"request":"现在去厨房，把抽屉拉开，保持打开。","contract":"leave-open"}
+  ]
+}

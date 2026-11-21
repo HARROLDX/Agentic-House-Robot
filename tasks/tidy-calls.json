@@ -1,0 +1,68 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "desk",
+      "bottle"
+    ]
+  },
+  {
+    "skill": "look",
+    "tilt_deg": 30
+  },
+  {
+    "skill": "search",
+    "label": "desk"
+  },
+  {
+    "skill": "search",
+    "label": "bottle"
+  },
+  {
+    "skill": "relation",
+    "predicate": "on",
+    "subject": "bottle",
+    "reference": "bedroom/desk"
+  },
+  {
+    "when": "contradicted",
+    "then": [
+      {
+        "skill": "dock",
+        "label": "bottle"
+      },
+      {
+        "skill": "pick",
+        "label": "bottle"
+      },
+      {
+        "skill": "carry"
+      },
+      {
+        "skill": "dock",
+        "label": "bedroom/desk"
+      },
+      {
+        "skill": "place",
+        "label": "desk"
+      },
+      {
+        "skill": "inspect",
+        "label": "desk"
+      },
+      {
+        "skill": "inspect",
+        "label": "bottle"
+      },
+      {
+        "skill": "relation",
+        "predicate": "on",
+        "subject": "bottle",
+        "reference": "bedroom/desk"
+      }
+    ]
+  },
+  {
+    "skill": "settle"
+  }
+]

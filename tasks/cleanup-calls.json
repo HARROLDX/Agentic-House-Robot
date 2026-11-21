@@ -1,0 +1,48 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "cardboard box",
+      "green wastebasket"
+    ]
+  },
+  {
+    "skill": "look",
+    "radians": 0.65,
+    "tilt_deg": 56
+  },
+  {
+    "skill": "search",
+    "label": "cardboard box"
+  },
+  {
+    "skill": "dock",
+    "label": "cardboard box"
+  },
+  {
+    "skill": "pick",
+    "label": "cardboard box"
+  },
+  {
+    "skill": "carry"
+  },
+  {
+    "skill": "look",
+    "tilt_deg": 28
+  },
+  {
+    "skill": "search",
+    "label": "green wastebasket"
+  },
+  {
+    "skill": "dock",
+    "label": "green wastebasket"
+  },
+  {
+    "skill": "place",
+    "label": "green wastebasket"
+  },
+  {
+    "skill": "settle"
+  }
+]

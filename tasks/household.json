@@ -1,0 +1,42 @@
+[
+  {
+    "id": "delivery",
+    "instruction": "Move the kitchen bottle to the bedroom desk.",
+    "plan": "delivery-calls.json"
+  },
+  {
+    "id": "drawer",
+    "instruction": "Open the kitchen drawer and close it again.",
+    "plan": "drawer-calls.json"
+  },
+  {
+    "id": "cleanup",
+    "instruction": "Put the discarded floor carton inside the wastebasket.",
+    "plan": "cleanup-calls.json"
+  },
+  {
+    "id": "inventory",
+    "instruction": "From the living room, report whether the bottle you saw was on the bedroom desk.",
+    "plan": "inventory-calls.json"
+  },
+  {
+    "id": "fetch",
+    "instruction": "Bring the kitchen bottle to the living room and hold it for me.",
+    "plan": "fetch-calls.json"
+  },
+  {
+    "id": "leave-open",
+    "instruction": "Leave the kitchen drawer open and withdraw your arm.",
+    "plan": "leave-open-calls.json"
+  },
+  {
+    "id": "revisit",
+    "instruction": "Inspect the bedroom desk, visit the living room, then guide me back to the same desk.",
+    "plan": "revisit-calls.json"
+  },
+  {
+    "id": "tidy",
+    "instruction": "Check the bedroom desk. If the bottle is on the floor, put it on the desk. If it is already there, leave it alone.",
+    "plan": "tidy-calls.json"
+  }
+]

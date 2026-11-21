@@ -1,0 +1,30 @@
+{
+  "name": "fold_bedroom_shirt_and_wait_at_living_center",
+  "description": "When status shows an empty gripper and the request is to fold the T-shirt on the bedroom bed, fold it, return to the living room center, and wait there.",
+  "steps": [
+    {
+      "skill": "status"
+    },
+    {
+      "skill": "navigate_room",
+      "room": "bedroom",
+      "center": true
+    },
+    {
+      "skill": "fold_shirt"
+    },
+    {
+      "skill": "navigate_room",
+      "room": "living",
+      "center": true
+    },
+    {
+      "skill": "settle"
+    }
+  ],
+  "lesson": {
+    "when": "Use for a bedroom shirt fold followed by a wait at the living room center when status reports held=null.",
+    "procedure": "One fold returned folded=false after ordinary bedroom arrival. Try the bedroom center as the starting pose and proceed home only if folded=true.",
+    "verify": "Require arrived=true for both center requests, folded=true before leaving the bedroom, and a settle reply showing positive elapsed time and an empty gripper."
+  }
+}

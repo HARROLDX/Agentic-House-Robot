@@ -1,0 +1,35 @@
+[
+  {
+    "skill": "watch",
+    "labels": [
+      "bottle",
+      "desk"
+    ]
+  },
+  {
+    "skill": "navigate_room",
+    "room": "kitchen"
+  },
+  {
+    "skill": "search",
+    "label": "bottle"
+  },
+  {
+    "skill": "dock",
+    "label": "bottle"
+  },
+  {
+    "skill": "pick",
+    "label": "bottle"
+  },
+  {
+    "skill": "carry"
+  },
+  {
+    "skill": "navigate_room",
+    "room": "living"
+  },
+  {
+    "skill": "settle"
+  }
+]

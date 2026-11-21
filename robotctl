@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# Entry point used by the agent on the simulation host.
+set -euo pipefail
+cd "$(dirname "$0")"
+export HOUSE_DATA=${HOUSE_DATA:-/media/msc-auto/HDD/Harroldx/household_moma}
+if [[ -z "${HOUSE_PLANNER_DEPS:-}" && -d "$HOUSE_DATA/planner-deps" ]]; then
+  export HOUSE_PLANNER_DEPS="$HOUSE_DATA/planner-deps"
+fi
+export PYTHONPATH="$PWD${HOUSE_PLANNER_DEPS:+:$HOUSE_PLANNER_DEPS}"
+client=("$HOUSE_DATA/vision/bin/python" scripts/skill.py)
+case "${1:-status}" in
+  start)
+    shift
+    if [[ -f "$HOUSE_DATA/active-run" ]] && [[ -S "$(cat "$HOUSE_DATA/active-run")/agent.sock" ]] &&
+       reply=$("${client[@]}" '{"skill":"status"}' 2>/dev/null); then
+      printf '%s\n' "$reply"
+      exit
+    fi
+    exec bash scripts/demo.sh "$@";;
+  session) shift; exec "$HOUSE_DATA/vision/bin/python" -m scripts.session "$@";;
+  check-tasks) shift; exec "$HOUSE_DATA/vision/bin/python" -m scripts.check_tasks "$@";;
+  sequence) shift; exec "$HOUSE_DATA/vision/bin/python" -m scripts.sequence "$@";;
+  practice) shift; exec "$HOUSE_DATA/vision/bin/python" -m scripts.practice "$@";;
+  mission) shift; exec "$HOUSE_DATA/vision/bin/python" scripts/mission.py "$@";;
+  learn) shift; exec "$HOUSE_DATA/vision/bin/python" scripts/learn_skill.py "$@";;
+  library) shift; exec "$HOUSE_DATA/vision/bin/python" scripts/skill_library.py "$@";;
+  agent) shift; exec "$HOUSE_DATA/vision/bin/python" scripts/agent_loop.py "$@";;
+  status) exec "${client[@]}" '{"skill":"status"}';;
+  call) exec "${client[@]}" "${2:?Pass a JSON skill command}";;
+  view)
+    reply=$("${client[@]}" '{"skill":"status"}') || { printf '%s\n' "$reply" >&2; exit 1; }
+    ep=$(cat "$HOUSE_DATA/active-run")
+    frame=$("$HOUSE_DATA/vision/bin/python" -c 'import json,sys; print(json.load(sys.stdin)["result"]["latest_view"])' <<< "$reply")
+    cat "$ep/$frame";;
+  stop) exec bash scripts/stop.sh;;
+  *) echo 'Usage: ./robotctl {start [--spawn X Y YAW]|status|call JSON|view|library COMMAND|agent ARGS|mission ARGS|session|check-tasks [--task ID]|sequence SUITE --seed N|practice ARGS|learn ARGS|stop}' >&2; exit 2;;
+esac

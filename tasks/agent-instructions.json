@@ -1,0 +1,50 @@
+{
+  "delivery": [
+    "Bring the mustard bottle from the kitchen and leave it on the writing desk in the bedroom.",
+    "The bottle in the kitchen belongs on my bedroom desk. Please put it there.",
+    "请把厨房里的芥末瓶送到卧室，放在书桌上。",
+    "去厨房拿瓶子，送到卧室的书桌上放好。"
+  ],
+  "drawer": [
+    "Pull the kitchen drawer open, then push it closed again.",
+    "In the kitchen, open the drawer and finish with it shut.",
+    "请先打开厨房的抽屉，然后再把它关好。",
+    "把厨房抽屉拉出来，再推回去关上。"
+  ],
+  "cleanup": [
+    "Pick up the discarded carton from the floor and put it inside the wastebasket.",
+    "The cardboard box on the floor is rubbish. Please put it in the bin.",
+    "把地上的废纸盒捡起来，放进垃圾桶里。",
+    "地板上有个不要的纸盒，请把它扔进废纸篓。"
+  ],
+  "inventory": [
+    "Look at the bedroom bottle and desk. From the living room, tell me whether the bottle was on that desk.",
+    "Check the bottle in the bedroom, then report from the living room whether it was on the desk.",
+    "先看卧室里的瓶子和书桌，到客厅再告诉我瓶子刚才是不是在那张桌子上。",
+    "查看卧室书桌和瓶子，去客厅后根据记忆回答：瓶子在书桌上吗？"
+  ],
+  "fetch": [
+    "Get the kitchen bottle and bring it to the living room. Hold it for me there.",
+    "Meet me in the living room with the kitchen bottle still in your gripper.",
+    "请把厨房里的瓶子拿到客厅，在客厅继续拿着它等我。",
+    "去厨房取瓶子，拿到客厅给我，先别放下。"
+  ],
+  "leave-open": [
+    "Open the drawer in the kitchen and pull your arm away. Leave the drawer open.",
+    "I need the kitchen drawer left open when you finish.",
+    "请拉开厨房的抽屉，收回机械臂，让抽屉保持打开。",
+    "打开厨房抽屉就行，别再关上它。"
+  ],
+  "revisit": [
+    "Remember the bedroom desk, visit the living room, and then guide me back to that same desk.",
+    "Look at the bedroom desk. Go to the living room, then take me back to the desk you saw.",
+    "先记住卧室的书桌，到客厅来，然后带我回到刚才那张书桌前。",
+    "看过卧室书桌之后来一趟客厅，再领我回到你记住的那张桌子旁边。"
+  ],
+  "tidy": [
+    "Tidy the bottle beside the bedroom desk: put it on the desk if it is on the floor, and leave it alone if it is already there.",
+    "I want the bedside bottle on my writing desk. Only pick it up if you find it on the floor.",
+    "整理卧室里的瓶子：在地上就放到书桌上，已经在桌上就不要碰。",
+    "卧室瓶子要放在书桌上。先看一下，如果它已经在那里就保持原位。"
+  ]
+}
